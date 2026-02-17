@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<info>
+    <id>customlinks</id>
+    <name>Custom Links</name>
+    <summary>Custom navigation links</summary>
+    <description>Add custom links with SVG icons</description>
+    <version>1.0.0</version>
+    <licence>agpl</licence>
+
+    <author>Your Name</author>
+
+    <namespace>CustomLinks</namespace>
+
+    <dependencies>
+        <nextcloud min-version="32" max-version="33"/>
+    </dependencies>
+
+    <settings>
+        <admin>OCA\CustomLinks\Settings\Admin</admin>
+    </settings>
+</info>

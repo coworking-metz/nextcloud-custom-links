@@ -1,0 +1,23 @@
+[
+    {
+        "id": "manager",
+        "caption": "Manager",
+        "title": "gestion CRM, abo, stats, etc",
+        "url": "https://manager.coworking-metz.fr",
+        "target": "_blank"
+    },
+    {
+        "id": "mail",
+        "caption": "Mail",
+        "title": "Lire les mails de l'association",
+        "url": "https://email.coworking-metz.fr",
+        "target": "_blank"
+    },
+    {
+        "id": "shop",
+        "caption": "Commandes",
+        "title": "Voir les commandes du jour",
+        "url": "https://www.coworking-metz.fr/wp-admin/edit.php?post_type=shop_order",
+        "target": "_blank"
+    }
+]
